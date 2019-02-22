@@ -5,7 +5,7 @@ We maintain highly available services and put emphasis on their stability, maint
 This is what we require from a project to consider running it as a supported LINDAT/CLARIN Service:
 
 - Open Source Code
-  - Clear [OSI-Approved License](http://opensource.org). If you need help choosing a license, you can use our [Public License Selector](http://ufal.github.io/lindat-license-selector/)
+  - Clear [OSI-Approved License](http://opensource.org). If you need help choosing a license, you can use our [Public License Selector](http://ufal.github.io/public-license-selector/)
   - Public version control repository and bug/issue tracker. Github, Bitbucket, Launchpad, whatever you like.
 - Documentation
 - Reasonable code quality (our judgement)
