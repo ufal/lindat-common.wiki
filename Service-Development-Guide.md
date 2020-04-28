@@ -11,6 +11,7 @@ This is what we require from a project to consider running it as a supported LIN
 - Reasonable code quality (our judgement)
 - Responsive maintainer
 - REST API (or willingness to implement one with our help) including documentation
+    - if applicable 
 - Graphical user interface with [LINDAT common theme](https://github.com/ufal/lindat-common) header/footer
 - Software and the data used by the service should be individually deposited in a digital repository (e.g., https://lindat.mff.cuni.cz/repository/xmlui/)
 - (Optional) using other components from LINDAT common theme e.g., [RefBox](https://lindat.mff.cuni.cz/refbox/)
